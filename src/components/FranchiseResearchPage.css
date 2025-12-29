@@ -1,0 +1,6 @@
+.right-section {
+    /* ...existing code... */
+    margin-top: 0;   /* Remove any top margin */
+    padding-top: 0;  /* Remove any top padding */
+    /* ...existing code... */
+}
